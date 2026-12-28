@@ -22,3 +22,26 @@ Self-hosted multi-service homelab built on an old 2015 desktop PC, designed to d
 ```bash
 cd ~/homelab
 docker compose up -d
+
+## Screenshots
+
+![Architecture](screenshots/architecture.png)
+
+![Jellyfin](screenshots/Screenshot 2026-12-28 224843.png)
+
+![Open WebUI](screenshots/Screenshot 2026-12-28 224914.png)
+
+![Nginx Proxy Manager](screenshots/Screenshot 2026-12-28 224929.png)
+
+![Tailscale](screenshots/Screenshot 2026-12-28 225000.png)
+
+## Screenshots
+
+![Architecture](screenshots/architecture.png)
+![Jellyfin](screenshots/jellyfin.png)
+![Open WebUI](screenshots/openwebui.png)
+![Nginx Proxy Manager](screenshots/npm.png)
+![Tailscale](screenshots/tailscale.png)
+![Docker PS](screenshots/docker-ps.png)
+![Jellyfin Playback](screenshots/jellyfin-play.png)
+![AI Chat](screenshots/ai-chat.png)
