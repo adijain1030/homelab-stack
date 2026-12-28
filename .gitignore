@@ -1,0 +1,10 @@
+# Media and user data should not be committed
+jellyfin-media/
+jellyfin-config/
+npm-data/
+letsencrypt/
+open-webui-data/
+*.mkv
+*.mp4
+*.avi
+*.iso
